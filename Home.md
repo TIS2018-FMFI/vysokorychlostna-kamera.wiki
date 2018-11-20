@@ -9,3 +9,4 @@ Táto wiki stránka slúži pre vytváranie zápisníc zo stretnutí.
 * [[Stretnutie štvrtok 7.11.|4. stretnutie 7.11.]]
 * [[Stretnutie utorok 13.11.|5. stretnutie 13.11.]]
 * [[Stretnutie pondelok 19.11.|6. stretnutie 19.11.]]
+* [[Stretnutie utorok 20.11.|7. stretnutie 20.11.]]
