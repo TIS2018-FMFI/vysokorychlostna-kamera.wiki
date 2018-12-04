@@ -10,3 +10,5 @@ Táto wiki stránka slúži pre vytváranie zápisníc zo stretnutí.
 * [[Stretnutie utorok 13.11.|5. stretnutie 13.11.]]
 * [[Stretnutie pondelok 19.11.|6. stretnutie 19.11.]]
 * [[Stretnutie utorok 20.11.|7. stretnutie 20.11.]]
+* [[Stretnutie štvrtok 29.11.|8. stretnutie 29.11.]]
+* [[Stretnutie utorok 4.12.|9. stretnutie 4.12.]]
